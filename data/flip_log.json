@@ -638,6 +638,28 @@
     "weekly_confluence": false
   },
   {
+    "ticker": "WFC",
+    "timeframe": "weekly",
+    "direction": "Bearish",
+    "signal": "SELL",
+    "flip_date": "2026-12-07",
+    "recorded_at": "2026-12-11",
+    "close": 76.81,
+    "supertrend": 90.96,
+    "quality_score": 73,
+    "quality_base_score": 73,
+    "quality_volume_ratio": 0.81,
+    "quality_momentum_pct": -8.49,
+    "quality_momentum_10_pct": -4.52,
+    "quality_prior_run": 22,
+    "quality_rsi": 40.6,
+    "quality_high_distance_pct": 0.12,
+    "atr_value": 4.7811,
+    "high_20": 91.99,
+    "low_20": 76.72,
+    "weekly_confluence": false
+  },
+  {
     "ticker": "CSCO",
     "timeframe": "weekly",
     "direction": "Bullish",
