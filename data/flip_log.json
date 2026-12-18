@@ -924,6 +924,28 @@
     "weekly_confluence": false
   },
   {
+    "ticker": "MPWR",
+    "timeframe": "weekly",
+    "direction": "Bullish",
+    "signal": "BUY",
+    "flip_date": "2026-12-14",
+    "recorded_at": "2026-12-18",
+    "close": 1539.97,
+    "supertrend": 1064.4,
+    "quality_score": 84,
+    "quality_base_score": 84,
+    "quality_volume_ratio": 1.01,
+    "quality_momentum_pct": 10.75,
+    "quality_momentum_10_pct": 11.09,
+    "quality_prior_run": 24,
+    "quality_rsi": 59.7,
+    "quality_high_distance_pct": -0.28,
+    "atr_value": 187.1447,
+    "high_20": 1544.3,
+    "low_20": 1096.23,
+    "weekly_confluence": false
+  },
+  {
     "ticker": "BLK",
     "timeframe": "weekly",
     "direction": "Bearish",
