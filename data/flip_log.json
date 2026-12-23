@@ -132,6 +132,28 @@
     "weekly_confluence": false
   },
   {
+    "ticker": "CDNS",
+    "timeframe": "weekly",
+    "direction": "Bearish",
+    "signal": "SELL",
+    "flip_date": "2026-12-21",
+    "recorded_at": "2026-12-23",
+    "close": 277.71,
+    "supertrend": 370.19,
+    "quality_score": 67,
+    "quality_base_score": 67,
+    "quality_volume_ratio": 0.92,
+    "quality_momentum_pct": -1.37,
+    "quality_momentum_10_pct": -13.08,
+    "quality_prior_run": 12,
+    "quality_rsi": 41.7,
+    "quality_high_distance_pct": 1.7,
+    "atr_value": 32.5855,
+    "high_20": 361.91,
+    "low_20": 273.07,
+    "weekly_confluence": false
+  },
+  {
     "ticker": "AVGO",
     "timeframe": "weekly",
     "direction": "Bullish",
