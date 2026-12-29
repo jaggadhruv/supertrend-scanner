@@ -31,175 +31,175 @@
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 343.76,
+    "close": 343.4,
     "supertrend": 329.83
   },
   "MSFT": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 463.73,
+    "close": 461.84,
     "supertrend": 434.03
   },
   "GOOG": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 285.76,
+    "close": 281.75,
     "supertrend": 267.49
   },
   "TSLA": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 385.83,
+    "close": 384.24,
     "supertrend": 396.16
   },
   "NVDA": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 141.85,
+    "close": 140.11,
     "supertrend": 142.99
   },
   "META": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 729.11,
+    "close": 722.07,
     "supertrend": 680.82
   },
   "AMZN": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 274.04,
-    "supertrend": 257.82
+    "close": 273.99,
+    "supertrend": 258.84
   },
   "LRCX": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 185.93,
+    "close": 181.22,
     "supertrend": 208.08
   },
   "AVGO": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 404.12,
-    "supertrend": 357.69
+    "close": 397.98,
+    "supertrend": 362.29
   },
   "NOW": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 79.62,
+    "close": 80.25,
     "supertrend": 85.74
   },
   "PLTR": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 206.82,
-    "supertrend": 189.27
+    "close": 208.53,
+    "supertrend": 191.08
   },
   "IBKR": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 81.82,
+    "close": 81.66,
     "supertrend": 76.16
   },
   "AMD": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 484.13,
+    "close": 476.95,
     "supertrend": 418.58
   },
   "NBIS": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 93.86,
+    "close": 91.11,
     "supertrend": 113.33
   },
   "HOOD": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 73.83,
+    "close": 72.07,
     "supertrend": 67.87
   },
   "ARM": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 187.12,
+    "close": 179.79,
     "supertrend": 163.15
   },
   "MA": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 682.01,
-    "supertrend": 655.61
+    "close": 683.18,
+    "supertrend": 657.31
   },
   "V": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 447.08,
-    "supertrend": 429.91
+    "close": 446.89,
+    "supertrend": 430.71
   },
   "ASML": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 1402.11,
+    "close": 1375.28,
     "supertrend": 1265.59
   },
   "GE": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 359.23,
+    "close": 354.47,
     "supertrend": 337.52
   },
   "NVO": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 40.55,
+    "close": 40.31,
     "supertrend": 40.98
   },
   "ORCL": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 117.71,
+    "close": 115.26,
     "supertrend": 106.49
   },
   "MU": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 746.26,
+    "close": 712.35,
     "supertrend": 687.57
   },
   "MNST": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 44.35,
+    "close": 44.31,
     "supertrend": 42.63
   },
   "LLY": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 1346.24,
+    "close": 1350.39,
     "supertrend": 1389.15
   },
   "AEG": {
@@ -211,254 +211,254 @@
   },
   "SNOW": {
     "last_run_date": "2026-12-29",
-    "direction": "Bearish",
-    "signal": "NONE",
-    "close": 302.31,
-    "supertrend": 302.39
+    "direction": "Bullish",
+    "signal": "BUY",
+    "close": 303.62,
+    "supertrend": 274.93
   },
   "CRM": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 156.03,
+    "close": 156.29,
     "supertrend": 169.14
   },
   "HWM": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 249.42,
-    "supertrend": 233.57
+    "close": 248.17,
+    "supertrend": 234.63
   },
   "SPCX": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 154.47,
-    "supertrend": 139.16
+    "close": 154.5,
+    "supertrend": 139.81
   },
   "PANW": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 500.11,
-    "supertrend": 447.69
+    "close": 507.71,
+    "supertrend": 456.61
   },
   "UNH": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 355.21,
+    "close": 353.85,
     "supertrend": 362.85
   },
   "SNDK": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 87.7,
+    "close": 86.52,
     "supertrend": 103.08
   },
   "INTC": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 58.44,
+    "close": 57.5,
     "supertrend": 62.02
   },
   "NFLX": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 64.6,
+    "close": 63.03,
     "supertrend": 60.75
   },
   "MRVL": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 161.91,
+    "close": 159.62,
     "supertrend": 145.01
   },
   "SOFI": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 13.15,
+    "close": 12.78,
     "supertrend": 13.46
   },
   "DRAM": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 39.97,
+    "close": 38.97,
     "supertrend": 36.21
   },
   "TSM": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 348.03,
+    "close": 342.59,
     "supertrend": 361.91
   },
   "WDC": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 358.47,
+    "close": 350.88,
     "supertrend": 310.83
   },
   "QCOM": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 164.41,
-    "supertrend": 146.65
+    "close": 163.08,
+    "supertrend": 147.05
   },
   "WMT": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 124.33,
+    "close": 124.61,
     "supertrend": 125.64
   },
   "HPE": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 49.92,
+    "close": 49.1,
     "supertrend": 44.39
   },
   "DDOG": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 194.53,
+    "close": 195.04,
     "supertrend": 173.71
   },
   "JPM": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 311.42,
-    "supertrend": 296.95
+    "close": 311.19,
+    "supertrend": 298.57
   },
   "AMAT": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 303.99,
-    "supertrend": 345.6
+    "close": 298.04,
+    "supertrend": 342.79
   },
   "SHOP": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 175.07,
+    "close": 177.28,
     "supertrend": 160.56
   },
   "CSCO": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 132.2,
-    "supertrend": 122.24
+    "close": 134.95,
+    "supertrend": 123.33
   },
   "GEV": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 816.09,
-    "supertrend": 728.2
+    "close": 809.29,
+    "supertrend": 734.13
   },
   "ADI": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 362.43,
+    "close": 358.64,
     "supertrend": 371.24
   },
   "TXN": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 295.19,
-    "supertrend": 263.98
+    "close": 292.01,
+    "supertrend": 264.98
   },
   "CRWD": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 259.28,
-    "supertrend": 228.3
+    "close": 263.13,
+    "supertrend": 234.18
   },
   "ADBE": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 207.25,
+    "close": 205.01,
     "supertrend": 220.51
   },
   "TEAM": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 127.47,
+    "close": 129.16,
     "supertrend": 142.13
   },
   "FTNT": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 202.79,
-    "supertrend": 180.72
+    "close": 208.01,
+    "supertrend": 186.31
   },
   "WDAY": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 166.35,
+    "close": 167.72,
     "supertrend": 175.84
   },
   "BAC": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 47.23,
-    "supertrend": 44.92
+    "close": 47.19,
+    "supertrend": 45.12
   },
   "WFC": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 79.61,
-    "supertrend": 75.59
+    "close": 79.33,
+    "supertrend": 75.89
   },
   "C": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 112.05,
+    "close": 111.68,
     "supertrend": 112.59
   },
   "NU": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 13.23,
+    "close": 13.02,
     "supertrend": 12.33
   },
   "PYPL": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 56.81,
+    "close": 56.49,
     "supertrend": 57.76
   },
   "COIN": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 98.08,
+    "close": 96.4,
     "supertrend": 105.39
   },
   "AFRM": {
@@ -472,141 +472,141 @@
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 817.37,
+    "close": 813.62,
     "supertrend": 838.45
   },
   "MS": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 167.95,
+    "close": 166.79,
     "supertrend": 171.88
   },
   "TGT": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 162.17,
+    "close": 161.96,
     "supertrend": 171.72
   },
   "BKNG": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 151.58,
+    "close": 149.19,
     "supertrend": 160.53
   },
   "BABA": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 83.26,
-    "supertrend": 88.75
+    "close": 81.68,
+    "supertrend": 87.73
   },
   "PDD": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 89.34,
+    "close": 88.15,
     "supertrend": 84.39
   },
   "MRK": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 138.22,
+    "close": 138.08,
     "supertrend": 143.2
   },
   "ISRG": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 436.4,
+    "close": 432.49,
     "supertrend": 410.85
   },
   "CAT": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 586.31,
+    "close": 584.0,
     "supertrend": 591.96
   },
   "BA": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 161.74,
-    "supertrend": 151.42
+    "close": 160.87,
+    "supertrend": 152.36
   },
   "LMT": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 623.61,
+    "close": 627.32,
     "supertrend": 596.62
   },
   "UPS": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 115.39,
-    "supertrend": 109.79
+    "close": 115.86,
+    "supertrend": 110.56
   },
   "FDX": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
-    "signal": "BUY",
-    "close": 315.96,
-    "supertrend": 297.32
+    "signal": "NONE",
+    "close": 315.19,
+    "supertrend": 299.99
   },
   "AAL": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 12.25,
+    "close": 12.17,
     "supertrend": 11.36
   },
   "DAL": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 83.58,
+    "close": 83.14,
     "supertrend": 86.86
   },
   "ABBV": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 293.21,
-    "supertrend": 280.28
+    "close": 295.04,
+    "supertrend": 280.59
   },
   "ABNB": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 182.44,
+    "close": 182.12,
     "supertrend": 173.58
   },
   "ABT": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 107.52,
+    "close": 106.98,
     "supertrend": 109.3
   },
   "ADP": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 319.25,
-    "supertrend": 303.77
+    "close": 321.36,
+    "supertrend": 304.52
   },
   "ADSK": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 216.89,
-    "supertrend": 236.25
+    "close": 220.18,
+    "supertrend": 236.03
   },
   "AEP": {
     "last_run_date": "2026-11-05",
@@ -619,28 +619,28 @@
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 287.76,
+    "close": 288.36,
     "supertrend": 289.97
   },
   "ALL": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 263.74,
+    "close": 264.74,
     "supertrend": 251.56
   },
   "AME": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 242.33,
+    "close": 241.57,
     "supertrend": 243.64
   },
   "AMGN": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 474.83,
+    "close": 476.59,
     "supertrend": 453.37
   },
   "AMT": {
@@ -654,197 +654,197 @@
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 234.69,
-    "supertrend": 209.86
+    "close": 232.72,
+    "supertrend": 211.93
   },
   "AON": {
     "last_run_date": "2026-12-29",
-    "direction": "Bearish",
-    "signal": "NONE",
-    "close": 330.26,
-    "supertrend": 330.7
+    "direction": "Bullish",
+    "signal": "BUY",
+    "close": 331.05,
+    "supertrend": 315.29
   },
   "APP": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 499.06,
+    "close": 493.94,
     "supertrend": 445.79
   },
   "AXP": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 306.86,
-    "supertrend": 290.96
+    "close": 305.86,
+    "supertrend": 292.24
   },
   "AZO": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 3055.01,
+    "close": 3081.88,
     "supertrend": 3151.21
   },
   "BDX": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 213.05,
+    "close": 214.39,
     "supertrend": 217.94
   },
   "BLK": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 1141.53,
+    "close": 1138.94,
     "supertrend": 1143.97
   },
   "BR": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 197.42,
+    "close": 198.06,
     "supertrend": 188.11
   },
   "BRO": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 74.33,
+    "close": 74.23,
     "supertrend": 75.63
   },
   "BSX": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 47.04,
+    "close": 46.01,
     "supertrend": 43.94
   },
   "CB": {
     "last_run_date": "2026-12-29",
-    "direction": "Bearish",
-    "signal": "NONE",
-    "close": 363.79,
-    "supertrend": 364.75
+    "direction": "Bullish",
+    "signal": "BUY",
+    "close": 365.1,
+    "supertrend": 351.55
   },
   "CBRE": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 139.98,
+    "close": 139.56,
     "supertrend": 140.81
   },
   "CDNS": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 278.42,
-    "supertrend": 310.19
+    "close": 279.02,
+    "supertrend": 308.15
   },
   "CHD": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
-    "signal": "SELL",
-    "close": 108.43,
-    "supertrend": 114.51
+    "signal": "NONE",
+    "close": 108.99,
+    "supertrend": 113.34
   },
   "CHTR": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 185.51,
-    "supertrend": 165.28
+    "close": 182.95,
+    "supertrend": 165.56
   },
   "CL": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 95.72,
+    "close": 95.8,
     "supertrend": 98.7
   },
   "CLX": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 103.88,
-    "supertrend": 111.92
+    "close": 104.24,
+    "supertrend": 110.43
   },
   "CMCSA": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 27.53,
-    "supertrend": 25.72
+    "close": 27.51,
+    "supertrend": 25.76
   },
   "CME": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 321.86,
+    "close": 323.66,
     "supertrend": 311.08
   },
   "COP": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 137.63,
-    "supertrend": 129.75
+    "close": 139.56,
+    "supertrend": 131.65
   },
   "COR": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 365.36,
-    "supertrend": 347.48
+    "close": 366.76,
+    "supertrend": 348.82
   },
   "COST": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 1053.08,
+    "close": 1056.83,
     "supertrend": 1058.77
   },
   "CPRT": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 33.96,
-    "supertrend": 31.73
+    "close": 34.09,
+    "supertrend": 31.91
   },
   "CSGP": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 31.84,
+    "close": 31.89,
     "supertrend": 33.23
   },
   "CSL": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 405.32,
+    "close": 403.04,
     "supertrend": 391.47
   },
   "CSX": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
-    "signal": "BUY",
-    "close": 49.82,
-    "supertrend": 47.46
+    "signal": "NONE",
+    "close": 50.13,
+    "supertrend": 47.82
   },
   "CTAS": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 229.5,
-    "supertrend": 218.21
+    "close": 231.82,
+    "supertrend": 219.29
   },
   "CVX": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 213.21,
-    "supertrend": 201.83
+    "close": 215.13,
+    "supertrend": 205.23
   },
   "D": {
     "last_run_date": "2026-11-05",
@@ -857,29 +857,29 @@
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 639.28,
+    "close": 636.11,
     "supertrend": 656.27
   },
   "DECK": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 74.92,
-    "supertrend": 80.92
+    "close": 74.19,
+    "supertrend": 79.82
   },
   "DHR": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 239.1,
-    "supertrend": 226.46
+    "close": 239.68,
+    "supertrend": 227.58
   },
   "DIS": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 135.3,
-    "supertrend": 129.02
+    "close": 135.5,
+    "supertrend": 129.17
   },
   "DLR": {
     "last_run_date": "2026-11-05",
@@ -892,8 +892,8 @@
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 245.98,
-    "supertrend": 230.1
+    "close": 247.38,
+    "supertrend": 230.84
   },
   "DUK": {
     "last_run_date": "2026-11-05",
@@ -905,288 +905,288 @@
   "EMR": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
-    "signal": "BUY",
-    "close": 164.77,
-    "supertrend": 154.69
+    "signal": "NONE",
+    "close": 164.95,
+    "supertrend": 155.55
   },
   "EOG": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 148.39,
-    "supertrend": 140.42
+    "close": 150.44,
+    "supertrend": 141.9
   },
   "EQIX": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 1077.65,
-    "supertrend": 1017.13
+    "close": 1072.01,
+    "supertrend": 1021.33
   },
   "ETN": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 336.07,
+    "close": 333.16,
     "supertrend": 345.06
   },
   "EW": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 105.39,
+    "close": 105.3,
     "supertrend": 101.19
   },
   "EXPD": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 203.71,
+    "close": 204.52,
     "supertrend": 207.78
   },
   "FAST": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 52.52,
+    "close": 52.4,
     "supertrend": 53.85
   },
   "FDS": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 312.78,
+    "close": 309.96,
     "supertrend": 322.25
   },
   "FFIV": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 448.74,
-    "supertrend": 403.38
+    "close": 456.97,
+    "supertrend": 410.67
   },
   "FICO": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 640.4,
+    "close": 629.72,
     "supertrend": 687.06
   },
   "GD": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 380.61,
+    "close": 380.47,
     "supertrend": 367.14
   },
   "GILD": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
-    "signal": "BUY",
-    "close": 165.6,
-    "supertrend": 155.17
+    "signal": "NONE",
+    "close": 165.89,
+    "supertrend": 156.48
   },
   "GIS": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 31.36,
+    "close": 30.98,
     "supertrend": 32.44
   },
   "GNRC": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 242.21,
-    "supertrend": 213.8
+    "close": 239.06,
+    "supertrend": 215.04
   },
   "HD": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 331.55,
-    "supertrend": 345.94
+    "close": 330.36,
+    "supertrend": 344.73
   },
   "HON": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 234.9,
-    "supertrend": 222.1
+    "close": 236.18,
+    "supertrend": 223.39
   },
   "HRL": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 18.93,
+    "close": 18.81,
     "supertrend": 19.9
   },
   "HSY": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 180.25,
+    "close": 179.0,
     "supertrend": 180.56
   },
   "HUBB": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 447.48,
+    "close": 445.43,
     "supertrend": 451.94
   },
   "HUBS": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 159.87,
+    "close": 159.32,
     "supertrend": 178.44
   },
   "IDXX": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 730.1,
+    "close": 729.25,
     "supertrend": 697.19
   },
   "INTU": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 279.92,
+    "close": 277.85,
     "supertrend": 298.22
   },
   "ITW": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
-    "signal": "BUY",
-    "close": 282.54,
-    "supertrend": 268.93
+    "signal": "NONE",
+    "close": 281.54,
+    "supertrend": 269.43
   },
   "JNJ": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 259.13,
+    "close": 259.8,
     "supertrend": 266.45
   },
   "KLAC": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 141.76,
+    "close": 139.43,
     "supertrend": 157.68
   },
   "KMB": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 102.89,
-    "supertrend": 107.15
+    "close": 101.47,
+    "supertrend": 106.97
   },
   "KMI": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 33.76,
+    "close": 34.1,
     "supertrend": 32.21
   },
   "KO": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 94.86,
+    "close": 94.7,
     "supertrend": 96.49
   },
   "LOW": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 219.73,
+    "close": 220.0,
     "supertrend": 228.78
   },
   "LULU": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 99.08,
+    "close": 97.78,
     "supertrend": 99.95
   },
   "MCD": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 287.81,
-    "supertrend": 277.02
+    "close": 290.14,
+    "supertrend": 277.77
   },
   "MCHP": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 68.04,
-    "supertrend": 59.88
+    "close": 67.37,
+    "supertrend": 60.49
   },
   "MCK": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 1098.5,
-    "supertrend": 1048.58
+    "close": 1106.82,
+    "supertrend": 1055.5
   },
   "MCO": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 486.1,
+    "close": 482.41,
     "supertrend": 492.13
   },
   "MDB": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 282.14,
+    "close": 279.66,
     "supertrend": 299.21
   },
   "MDLZ": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 64.32,
+    "close": 64.4,
     "supertrend": 65.58
   },
   "MELI": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 1515.59,
+    "close": 1493.68,
     "supertrend": 1535.9
   },
   "MPC": {
     "last_run_date": "2026-12-29",
-    "direction": "Bearish",
-    "signal": "NONE",
-    "close": 365.38,
-    "supertrend": 369.48
+    "direction": "Bullish",
+    "signal": "BUY",
+    "close": 376.57,
+    "supertrend": 343.54
   },
   "MPWR": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 1444.68,
+    "close": 1426.06,
     "supertrend": 1291.86
   },
   "MSI": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 569.8,
-    "supertrend": 546.35
+    "close": 573.73,
+    "supertrend": 548.21
   },
   "MTD": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 1686.86,
+    "close": 1687.43,
     "supertrend": 1725.3
   },
   "NEE": {
@@ -1200,21 +1200,21 @@
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 393.82,
-    "supertrend": 342.53
+    "close": 397.54,
+    "supertrend": 350.63
   },
   "NKE": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 33.69,
+    "close": 33.42,
     "supertrend": 35.1
   },
   "NOC": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 580.26,
+    "close": 582.75,
     "supertrend": 552.54
   },
   "O": {
@@ -1228,42 +1228,42 @@
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 172.61,
+    "close": 172.58,
     "supertrend": 176.53
   },
   "OKTA": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 230.97,
-    "supertrend": 200.22
+    "close": 242.5,
+    "supertrend": 208.34
   },
   "ORLY": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 90.63,
+    "close": 90.84,
     "supertrend": 91.13
   },
   "OXY": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 53.06,
-    "supertrend": 50.04
+    "close": 53.34,
+    "supertrend": 50.68
   },
   "PAYC": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 248.78,
+    "close": 250.88,
     "supertrend": 260.92
   },
   "PCTY": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 181.01,
+    "close": 182.4,
     "supertrend": 186.69
   },
   "PEG": {
@@ -1277,29 +1277,29 @@
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 141.34,
+    "close": 141.85,
     "supertrend": 135.26
   },
   "PG": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 175.35,
+    "close": 175.31,
     "supertrend": 170.48
   },
   "PGR": {
     "last_run_date": "2026-12-29",
-    "direction": "Bearish",
-    "signal": "NONE",
-    "close": 231.1,
-    "supertrend": 231.65
+    "direction": "Bullish",
+    "signal": "BUY",
+    "close": 232.33,
+    "supertrend": 221.84
   },
   "PH": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 958.17,
-    "supertrend": 906.37
+    "close": 959.06,
+    "supertrend": 910.81
   },
   "PLD": {
     "last_run_date": "2026-11-05",
@@ -1312,8 +1312,8 @@
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 198.98,
-    "supertrend": 212.49
+    "close": 199.37,
+    "supertrend": 211.23
   },
   "PSA": {
     "last_run_date": "2026-11-05",
@@ -1326,71 +1326,71 @@
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 253.96,
-    "supertrend": 238.22
+    "close": 261.85,
+    "supertrend": 242.21
   },
   "PWR": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 669.14,
+    "close": 669.21,
     "supertrend": 669.32
   },
   "REGN": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 1040.0,
+    "close": 1048.05,
     "supertrend": 993.02
   },
   "ROK": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 404.94,
+    "close": 404.16,
     "supertrend": 406.16
   },
   "ROP": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 454.75,
+    "close": 458.84,
     "supertrend": 473.92
   },
   "ROST": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 196.77,
+    "close": 197.85,
     "supertrend": 207.95
   },
   "RTX": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 210.25,
+    "close": 208.96,
     "supertrend": 202.0
   },
   "SBUX": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 107.89,
+    "close": 107.82,
     "supertrend": 107.95
   },
   "SCHW": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 95.2,
-    "supertrend": 90.88
+    "close": 94.92,
+    "supertrend": 91.05
   },
   "SNPS": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 420.43,
-    "supertrend": 468.04
+    "close": 419.66,
+    "supertrend": 463.47
   },
   "SO": {
     "last_run_date": "2026-11-05",
@@ -1410,28 +1410,28 @@
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 470.6,
-    "supertrend": 449.22
+    "close": 471.05,
+    "supertrend": 450.17
   },
   "SPOT": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 619.51,
+    "close": 624.92,
     "supertrend": 640.93
   },
   "SRE": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 79.17,
+    "close": 78.87,
     "supertrend": 81.94
   },
   "SYK": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 299.24,
+    "close": 295.67,
     "supertrend": 310.48
   },
   "T": {
@@ -1445,105 +1445,105 @@
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 140.74,
+    "close": 141.18,
     "supertrend": 144.4
   },
   "TMO": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 727.25,
-    "supertrend": 685.84
+    "close": 729.65,
+    "supertrend": 687.59
   },
   "TMUS": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 171.25,
+    "close": 171.6,
     "supertrend": 161.25
   },
   "TRV": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 386.66,
+    "close": 388.22,
     "supertrend": 392.08
   },
   "TSCO": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 36.98,
+    "close": 36.69,
     "supertrend": 37.52
   },
   "TT": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 393.79,
-    "supertrend": 419.39
+    "close": 392.43,
+    "supertrend": 414.5
   },
   "TTWO": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 210.2,
-    "supertrend": 229.54
+    "close": 208.82,
+    "supertrend": 228.2
   },
   "TYL": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 412.16,
+    "close": 415.19,
     "supertrend": 397.12
   },
   "UBER": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 60.86,
+    "close": 58.86,
     "supertrend": 62.91
   },
   "UNP": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
-    "signal": "BUY",
-    "close": 292.92,
-    "supertrend": 279.48
+    "signal": "NONE",
+    "close": 293.47,
+    "supertrend": 281.2
   },
   "VEEV": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 277.66,
+    "close": 277.2,
     "supertrend": 287.01
   },
   "VLO": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 366.07,
-    "supertrend": 341.47
+    "close": 377.71,
+    "supertrend": 344.68
   },
   "VLTO": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 117.88,
+    "close": 117.92,
     "supertrend": 119.94
   },
   "VRSK": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 215.0,
+    "close": 214.82,
     "supertrend": 202.78
   },
   "VRTX": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 522.51,
+    "close": 522.24,
     "supertrend": 516.87
   },
   "VZ": {
@@ -1557,7 +1557,7 @@
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 175.27,
+    "close": 175.84,
     "supertrend": 178.8
   },
   "WELL": {
@@ -1571,22 +1571,22 @@
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 242.98,
+    "close": 243.42,
     "supertrend": 244.55
   },
   "WMB": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 74.21,
+    "close": 74.47,
     "supertrend": 70.09
   },
   "WSM": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 175.39,
-    "supertrend": 191.89
+    "close": 175.15,
+    "supertrend": 189.2
   },
   "XEL": {
     "last_run_date": "2026-11-05",
@@ -1599,21 +1599,21 @@
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 161.4,
-    "supertrend": 153.46
+    "close": 162.84,
+    "supertrend": 155.43
   },
   "ZTS": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 84.33,
+    "close": 82.64,
     "supertrend": 78.62
   },
   "APH": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 79.0,
+    "close": 78.38,
     "supertrend": 80.82
   },
   "TDG": {
@@ -1627,15 +1627,15 @@
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 432.0,
+    "close": 429.63,
     "supertrend": 393.21
   },
   "ICE": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 182.04,
-    "supertrend": 174.36
+    "close": 182.3,
+    "supertrend": 175.61
   },
   "MSCI": {
     "last_run_date": "2026-10-17",
@@ -1648,14 +1648,14 @@
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 1186.03,
+    "close": 1183.71,
     "supertrend": 1246.56
   },
   "EME": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 692.28,
+    "close": 688.13,
     "supertrend": 642.08
   },
   "HCA": {
@@ -1669,14 +1669,14 @@
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 187.58,
+    "close": 183.45,
     "supertrend": 204.0
   },
   "CEG": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 275.06,
+    "close": 278.82,
     "supertrend": 257.21
   },
   "VST": {
@@ -1711,154 +1711,154 @@
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 1137.0,
-    "supertrend": 1047.7
+    "close": 1131.71,
+    "supertrend": 1047.97
   },
   "ACN": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 227.42,
+    "close": 230.71,
     "supertrend": 245.78
   },
   "CHKP": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 186.31,
-    "supertrend": 172.0
+    "close": 189.71,
+    "supertrend": 174.76
   },
   "COHR": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 252.0,
+    "close": 248.2,
     "supertrend": 233.11
   },
   "DOCU": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 80.26,
+    "close": 80.95,
     "supertrend": 78.26
   },
   "DT": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 53.09,
-    "supertrend": 48.73
+    "close": 53.26,
+    "supertrend": 49.21
   },
   "DUOL": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 172.68,
+    "close": 170.09,
     "supertrend": 155.07
   },
   "ENTG": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 147.53,
+    "close": 143.66,
     "supertrend": 131.71
   },
   "EPAM": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 157.47,
+    "close": 158.88,
     "supertrend": 159.14
   },
   "ESTC": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 78.79,
+    "close": 79.08,
     "supertrend": 86.37
   },
   "INFY": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 11.82,
-    "supertrend": 12.56
+    "close": 11.85,
+    "supertrend": 12.52
   },
   "IOT": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 43.28,
-    "supertrend": 38.68
+    "close": 43.5,
+    "supertrend": 39.17
   },
   "KEYS": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 307.32,
+    "close": 302.36,
     "supertrend": 299.09
   },
   "MNDY": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 66.78,
+    "close": 66.9,
     "supertrend": 72.4
   },
   "MOD": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 253.75,
-    "supertrend": 237.14
+    "close": 253.77,
+    "supertrend": 238.96
   },
   "NXPI": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 271.95,
-    "supertrend": 239.56
+    "close": 269.14,
+    "supertrend": 241.63
   },
   "ONTO": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 175.0,
-    "supertrend": 199.75
+    "close": 167.19,
+    "supertrend": 199.11
   },
   "PATH": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 9.15,
+    "close": 9.16,
     "supertrend": 9.98
   },
   "PINS": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 20.51,
+    "close": 19.85,
     "supertrend": 21.57
   },
   "PTC": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 196.95,
-    "supertrend": 195.12
+    "close": 197.19,
+    "supertrend": 195.31
   },
   "RDDT": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 112.08,
+    "close": 107.67,
     "supertrend": 103.53
   },
   "RMBS": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 95.01,
+    "close": 93.54,
     "supertrend": 82.13
   },
   "ROKU": {
@@ -1872,140 +1872,140 @@
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 204.8,
-    "supertrend": 194.74
+    "close": 206.49,
+    "supertrend": 196.74
   },
   "SE": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 76.22,
+    "close": 74.02,
     "supertrend": 69.94
   },
   "SMCI": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 26.73,
+    "close": 26.34,
     "supertrend": 23.73
   },
   "TER": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 228.06,
-    "supertrend": 261.17
+    "close": 220.31,
+    "supertrend": 259.64
   },
   "TTD": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 15.24,
+    "close": 14.79,
     "supertrend": 16.16
   },
   "TWLO": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 174.23,
+    "close": 175.47,
     "supertrend": 191.78
   },
   "ZM": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 88.16,
-    "supertrend": 81.5
+    "close": 88.12,
+    "supertrend": 81.53
   },
   "MANH": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 231.37,
+    "close": 236.94,
     "supertrend": 249.81
   },
   "STX": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 606.51,
-    "supertrend": 510.44
+    "close": 602.76,
+    "supertrend": 520.69
   },
   "NTES": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 111.0,
+    "close": 110.09,
     "supertrend": 106.38
   },
   "NEM": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 107.98,
+    "close": 106.37,
     "supertrend": 101.81
   },
   "TEL": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 221.27,
-    "supertrend": 204.36
+    "close": 219.37,
+    "supertrend": 204.41
   },
   "NTAP": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 200.73,
+    "close": 201.59,
     "supertrend": 184.46
   },
   "COF": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 171.33,
+    "close": 169.58,
     "supertrend": 175.34
   },
   "DELL": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 357.63,
+    "close": 357.18,
     "supertrend": 307.67
   },
   "SN": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 248.53,
+    "close": 247.06,
     "supertrend": 264.16
   },
   "CAH": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 279.77,
-    "supertrend": 268.34
+    "close": 282.1,
+    "supertrend": 269.1
   },
   "GWW": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 1423.18,
+    "close": 1433.09,
     "supertrend": 1464.42
   },
   "MAR": {
     "last_run_date": "2026-12-29",
     "direction": "Bearish",
     "signal": "NONE",
-    "close": 406.12,
+    "close": 408.67,
     "supertrend": 418.0
   },
   "ALAB": {
     "last_run_date": "2026-12-29",
     "direction": "Bullish",
     "signal": "NONE",
-    "close": 208.85,
+    "close": 197.75,
     "supertrend": 184.73
   }
 }
