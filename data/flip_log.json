@@ -88,6 +88,28 @@
     "weekly_confluence": false
   },
   {
+    "ticker": "OKTA",
+    "timeframe": "weekly",
+    "direction": "Bullish",
+    "signal": "BUY",
+    "flip_date": "2026-12-28",
+    "recorded_at": "2026-12-30",
+    "close": 242.5,
+    "supertrend": 161.08,
+    "quality_score": 70,
+    "quality_base_score": 70,
+    "quality_volume_ratio": 0.82,
+    "quality_momentum_pct": 16.89,
+    "quality_momentum_10_pct": 13.82,
+    "quality_prior_run": 8,
+    "quality_rsi": 63.9,
+    "quality_high_distance_pct": -1.02,
+    "atr_value": 29.3525,
+    "high_20": 244.99,
+    "low_20": 127.6,
+    "weekly_confluence": false
+  },
+  {
     "ticker": "FDX",
     "timeframe": "daily",
     "direction": "Bullish",
