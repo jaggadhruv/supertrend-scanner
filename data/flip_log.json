@@ -44,6 +44,28 @@
     "weekly_confluence": false
   },
   {
+    "ticker": "CB",
+    "timeframe": "daily",
+    "direction": "Bullish",
+    "signal": "BUY",
+    "flip_date": "2026-12-29",
+    "recorded_at": "2026-12-31",
+    "close": 365.1,
+    "supertrend": 351.55,
+    "quality_score": 66,
+    "quality_base_score": 51,
+    "quality_volume_ratio": 0.55,
+    "quality_momentum_pct": 2.74,
+    "quality_momentum_10_pct": 2.87,
+    "quality_prior_run": 11,
+    "quality_rsi": 52.2,
+    "quality_high_distance_pct": -4.79,
+    "atr_value": 5.1035,
+    "high_20": 383.46,
+    "low_20": 344.38,
+    "weekly_confluence": true
+  },
+  {
     "ticker": "SNOW",
     "timeframe": "daily",
     "direction": "Bullish",
