@@ -44,6 +44,28 @@
     "weekly_confluence": false
   },
   {
+    "ticker": "EPAM",
+    "timeframe": "daily",
+    "direction": "Bullish",
+    "signal": "BUY",
+    "flip_date": "2026-12-30",
+    "recorded_at": "2027-01-01",
+    "close": 159.65,
+    "supertrend": 149.85,
+    "quality_score": 71,
+    "quality_base_score": 56,
+    "quality_volume_ratio": 0.49,
+    "quality_momentum_pct": 1.55,
+    "quality_momentum_10_pct": 7.94,
+    "quality_prior_run": 11,
+    "quality_rsi": 57.2,
+    "quality_high_distance_pct": -7.54,
+    "atr_value": 3.9633,
+    "high_20": 172.66,
+    "low_20": 143.47,
+    "weekly_confluence": true
+  },
+  {
     "ticker": "ABT",
     "timeframe": "daily",
     "direction": "Bullish",
